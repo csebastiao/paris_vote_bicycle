@@ -1,6 +1,0 @@
-pytest
-pre-commit
-geopandas
-statsmodels
-beautifulsoup4
-matplotlib-map-utils

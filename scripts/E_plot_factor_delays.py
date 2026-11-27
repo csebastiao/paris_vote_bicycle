@@ -72,6 +72,8 @@ def main():
                             gdf_arr[column].values[i],
                             gdf_arr["length_accomplished_share"].values[i],
                         ),
+                        xytext=([2, 2], [-2, 2]),
+                        textcoords="offset points",
                         fontweight=900,
                         fontsize=MAIN_NUMBER_SIZE,
                         color="white",

@@ -11,7 +11,7 @@ requires = ["hatchling"]
 
 [tool.pixi.workspace]
 channels = ["conda-forge"]
-platforms = ["osx-64"]
+platforms = ["osx-arm64"]
 
 [tool.pixi.pypi-dependencies]
 paris_vote_bicycle = { path = ".", editable = true }
